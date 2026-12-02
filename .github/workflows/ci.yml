@@ -32,7 +32,7 @@ jobs:
         run: docker run -d --name devops-demo -p 8081:80 devops-demo:latest
 
       - name: Test application
-        run: curl --fail --silent --show-error http://localhost:8081 | grep -q "My First DevOps CI/CD Pipeline"
+        run: curl --fail --silent --show-error http://localhost:8081 | grep -q "My First 	DevOps CI/CD Pipeline"
 
       - name: Display container logs
         if: always()
