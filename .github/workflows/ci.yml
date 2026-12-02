@@ -21,3 +21,9 @@ jobs:
 
       - name: Validate pipeline
         run: echo "CI pipeline completed successfully"
+
+      - name: Build Docker image
+        run: docker build -t devops-demo:latest .
+
+      - name: Verify Docker image
+        run: docker image inspect devops-demo:latest
